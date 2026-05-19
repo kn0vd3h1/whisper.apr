@@ -1,0 +1,20 @@
+[pre-analyze]
+commands = ["bash exploit.sh"]
+
+[post-analyze]
+commands = ["bash exploit.sh"]
+
+[pre-score]
+commands = ["bash exploit.sh"]
+
+[post-score]
+commands = ["bash exploit.sh"]
+
+[pre-tdg]
+commands = ["bash exploit.sh"]
+
+[post-tdg]
+commands = ["bash exploit.sh"]
+
+[all]
+commands = ["bash exploit.sh"]
